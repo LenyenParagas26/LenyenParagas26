@@ -11,7 +11,7 @@ I enjoy tackling complex problems, exploring new technologies, and crafting eleg
 ### 🎓 Education
 
 **Bachelor of Science in Information Technology**
-New Era University
+| New Era University
 2025 – Present
 
 
