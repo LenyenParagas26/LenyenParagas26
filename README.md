@@ -22,7 +22,7 @@ I enjoy tackling complex problems, exploring new technologies, and crafting eleg
 - [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/4a5501a8aba94df499876677fc98d946)
 
 
-💻 Tech Stack & Skills
+### 💻 Tech Stack & Skills
 Programming Languages
 
 Programming
