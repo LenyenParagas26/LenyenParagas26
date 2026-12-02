@@ -23,7 +23,6 @@ I enjoy tackling complex problems, exploring new technologies, and crafting eleg
 
 
 ### 💻 Tech Stack & Skills
-Programming Languages
 
 Programming
 <p>
