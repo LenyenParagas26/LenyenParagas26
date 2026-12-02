@@ -24,19 +24,19 @@ I enjoy tackling complex problems, exploring new technologies, and crafting eleg
 
 ### 💻 Tech Stack & Skills
 
-Programming
+Programming:
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
 
-Database
+Database:
 
 <p>
   <img src="https://img.shields.io/badge/IBM_DB2-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
 </p>
 
-Tools & Technologies
+Tools & Technologies:
 
 <p>
   <img src="https://img.shields.io/badge/Lucidchart-F96B13?style=for-the-badge&logo=lucid&logoColor=white" />
