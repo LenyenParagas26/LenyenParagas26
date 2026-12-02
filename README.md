@@ -3,8 +3,7 @@
 
 ### 👋 About Me
 
-Hello! I'm **Lenyen A. Paragas**, an Information Technology student at New Era University with a flair for coding and database management.
-
+I am **Lenyen A. Paragas**, an Information Technology student at New Era University with a flair for coding and database management.
 I enjoy tackling complex problems, exploring new technologies, and crafting elegant solutions through programming. I'm continuously learning and developing my skills in technology.
 
 
